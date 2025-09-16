@@ -1,0 +1,98 @@
+.campaign-details-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.campaign-header {
+  margin-bottom: 30px;
+}
+
+.campaign-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.campaign-creator {
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+.campaign-stats {
+  display: flex;
+  justify-content: space-between;
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  color: #6c757d;
+}
+
+.campaign-description {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.donation-form {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.donation-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.donation-input input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.donate-button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.donate-button:hover {
+  background-color: #218838;
+}
+
+.donate-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #dc3545;
+  margin-top: 10px;
+}
+
+.loading-indicator {
+  display: inline-block;
+  margin-left: 10px;
+}
